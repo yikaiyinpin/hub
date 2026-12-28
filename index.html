@@ -98,6 +98,8 @@
   }
   .icon-box img { width: 34px; height: 34px; object-fit: contain; border-radius: 9px; }
   .name { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* 长名字卡片（如「123 软件插件分享」）：单行放不下会出省略号，改成自动折两行、字号略小 */
+  .name.long { font-size: 13px; line-height: 1.25; white-space: normal; overflow: visible; text-overflow: clip; }
   .name .tip { display: block; font-size: 11px; font-weight: 400; color: #8b949e; white-space: nowrap; margin-top: 2px; }
   .desc { margin-top: 6px; font-size: 12px; color: #8b949e; line-height: 1.5; }
   .key {
@@ -331,7 +333,7 @@
     </a>
     <a class="card" href="https://1856638922.share.123pan.cn/123pan/hRp8vd-zYbm3" target="_blank" rel="noopener">
       <div class="icon-box"><img src="icon53.png" alt="123软件插件分享图标"></div>
-      <div class="name">123 软件插件分享</div>
+      <div class="name long">123 软件插件分享</div>
     </a>
   </div>
 
