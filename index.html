@@ -98,8 +98,8 @@
   }
   .icon-box img { width: 34px; height: 34px; object-fit: contain; border-radius: 9px; }
   .name { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  /* 名字长的卡片（如「123 软件插件分享」）单列放不下会被省略号截断，改成横跨两列显示 */
-  .card.card-wide { grid-column: span 2; }
+  /* 「软件插件分享」6 个字比其它卡片名字长，单列 71px 放不下 14px，字号略收一点保证一行不省略 */
+  .name.small { font-size: 12px; letter-spacing: -0.2px; }
   .name .tip { display: block; font-size: 11px; font-weight: 400; color: #8b949e; white-space: nowrap; margin-top: 2px; }
   .desc { margin-top: 6px; font-size: 12px; color: #8b949e; line-height: 1.5; }
   .key {
@@ -331,9 +331,9 @@
       <div class="icon-box"><img src="icon52.png" alt="云犀摄像头图标"></div>
       <div class="name">云犀摄像头</div>
     </a>
-    <a class="card card-wide" href="https://1856638922.share.123pan.cn/123pan/hRp8vd-zYbm3" target="_blank" rel="noopener">
-      <div class="icon-box"><img src="icon53.png" alt="123软件插件分享图标"></div>
-      <div class="name">123 软件插件分享</div>
+    <a class="card" href="https://1856638922.share.123pan.cn/123pan/hRp8vd-zYbm3" target="_blank" rel="noopener">
+      <div class="icon-box"><img src="icon53.png" alt="软件插件分享图标"></div>
+      <div class="name small">软件插件分享</div>
     </a>
   </div>
 
